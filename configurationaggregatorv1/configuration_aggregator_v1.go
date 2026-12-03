@@ -15,7 +15,7 @@
  */
 
 /*
- * IBM OpenAPI SDK Code Generator Version: 3.117.2-f568b7d6-20261016-181021
+ * IBM OpenAPI SDK Code Generator Version: 3.117.3-3e91ab11-20261028-182643
  */
 
 // Package configurationaggregatorv1 : Operations and models for the ConfigurationAggregatorV1 service
@@ -1429,6 +1429,12 @@ type ChatHistoryResponse struct {
 
 	// The natural language based resource query string.
 	Query *string `json:"query" validate:"required"`
+
+	// The timestamp when the chat history entry was created.
+	CreatedAt *strfmt.DateTime `json:"created_at,omitempty"`
+
+	// The timestamp when the chat history entry was updated.
+	UpdatedAt *strfmt.DateTime `json:"updated_at,omitempty"`
 }
 
 // UnmarshalChatHistoryResponse unmarshals an instance of ChatHistoryResponse from the specified map of raw messages.
@@ -1447,6 +1453,16 @@ func UnmarshalChatHistoryResponse(m map[string]json.RawMessage, result interface
 	err = core.UnmarshalPrimitive(m, "query", &obj.Query)
 	if err != nil {
 		err = core.SDKErrorf(err, "", "query-error", common.GetComponentInfo())
+		return
+	}
+	err = core.UnmarshalPrimitive(m, "created_at", &obj.CreatedAt)
+	if err != nil {
+		err = core.SDKErrorf(err, "", "created_at-error", common.GetComponentInfo())
+		return
+	}
+	err = core.UnmarshalPrimitive(m, "updated_at", &obj.UpdatedAt)
+	if err != nil {
+		err = core.SDKErrorf(err, "", "updated_at-error", common.GetComponentInfo())
 		return
 	}
 	reflect.ValueOf(result).Elem().Set(reflect.ValueOf(obj))

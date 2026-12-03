@@ -512,7 +512,7 @@ var _ = Describe(`ConfigurationAggregatorV1`, func() {
 					// Set mock response
 					res.Header().Set("Content-type", "application/json")
 					res.WriteHeader(200)
-					fmt.Fprintf(res, "%s", `{"total_count": 0, "chats": [{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?"}]}`)
+					fmt.Fprintf(res, "%s", `{"total_count": 0, "chats": [{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?", "created_at": "2024-01-01T10:00:00.000Z", "updated_at": "2024-01-01T10:00:00.000Z"}]}`)
 				}))
 			})
 			It(`Invoke ListNlpChatHistory successfully with retries`, func() {
@@ -565,7 +565,7 @@ var _ = Describe(`ConfigurationAggregatorV1`, func() {
 					// Set mock response
 					res.Header().Set("Content-type", "application/json")
 					res.WriteHeader(200)
-					fmt.Fprintf(res, "%s", `{"total_count": 0, "chats": [{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?"}]}`)
+					fmt.Fprintf(res, "%s", `{"total_count": 0, "chats": [{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?", "created_at": "2024-01-01T10:00:00.000Z", "updated_at": "2024-01-01T10:00:00.000Z"}]}`)
 				}))
 			})
 			It(`Invoke ListNlpChatHistory successfully`, func() {
@@ -730,7 +730,7 @@ var _ = Describe(`ConfigurationAggregatorV1`, func() {
 					// Set mock response
 					res.Header().Set("Content-type", "application/json")
 					res.WriteHeader(201)
-					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?"}`)
+					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?", "created_at": "2024-01-01T10:00:00.000Z", "updated_at": "2024-01-01T10:00:00.000Z"}`)
 				}))
 			})
 			It(`Invoke CreateNlpChatHistory successfully with retries`, func() {
@@ -801,7 +801,7 @@ var _ = Describe(`ConfigurationAggregatorV1`, func() {
 					// Set mock response
 					res.Header().Set("Content-type", "application/json")
 					res.WriteHeader(201)
-					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?"}`)
+					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?", "created_at": "2024-01-01T10:00:00.000Z", "updated_at": "2024-01-01T10:00:00.000Z"}`)
 				}))
 			})
 			It(`Invoke CreateNlpChatHistory successfully`, func() {
@@ -981,7 +981,7 @@ var _ = Describe(`ConfigurationAggregatorV1`, func() {
 					// Set mock response
 					res.Header().Set("Content-type", "application/json")
 					res.WriteHeader(200)
-					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?"}`)
+					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?", "created_at": "2024-01-01T10:00:00.000Z", "updated_at": "2024-01-01T10:00:00.000Z"}`)
 				}))
 			})
 			It(`Invoke UpdateNlpChatHistory successfully with retries`, func() {
@@ -1054,7 +1054,7 @@ var _ = Describe(`ConfigurationAggregatorV1`, func() {
 					// Set mock response
 					res.Header().Set("Content-type", "application/json")
 					res.WriteHeader(200)
-					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?"}`)
+					fmt.Fprintf(res, "%s", `{"id": "89e6c312-9fad-4c5f-98b0-ffce9d171c12", "title": "IKSConfig", "query": "How many COS buckets do I have?", "created_at": "2024-01-01T10:00:00.000Z", "updated_at": "2024-01-01T10:00:00.000Z"}`)
 				}))
 			})
 			It(`Invoke UpdateNlpChatHistory successfully`, func() {
